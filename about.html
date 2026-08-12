@@ -9,6 +9,7 @@
       content="What FFmpeg is, split by who's asking: people converting a file, developers embedding it, and teams redistributing it."
     />
     <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./copy-code.ts"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -52,7 +53,8 @@
             You want the <code>ffmpeg</code> command-line tool. Point it at a file and tell it what
             you want out the other end:
           </p>
-          <pre><code>ffmpeg -i input.mp4 output.avi</code></pre>
+          <p class="code-label">Terminal — run in the folder containing input.mp4</p>
+          <div class="code-block"><pre><code>ffmpeg -i input.mp4 output.avi</code></pre></div>
           <p>
             That one line converts a container format, but the same tool trims clips, resizes
             video, strips or replaces audio tracks, burns in subtitles, and extracts still frames —
