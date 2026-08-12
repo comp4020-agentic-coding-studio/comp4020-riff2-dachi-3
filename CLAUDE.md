@@ -27,6 +27,29 @@ the cutoff, the private-repo phase, the weekly `start` skill and the
 reflection are all done, and none of it governs what you do here. Read it for
 how they worked, not for what you owe.
 
+## How this riff's work actually gets done
+
+This riff runs on its own loop, separate from the crit process above:
+
+1. **Rough idea → enhanced prompt.** Ritesh proposes a change in plain language.
+   Claude runs the `grill-me` skill against it to turn ambiguity into a specific,
+   buildable spec, then hands the enhanced prompt back to Ritesh rather than
+   building from the rough version.
+2. **Prompt → issues.** Once Ritesh confirms the enhanced prompt, Claude files it
+   as GitHub issues on this repo (`comp4020-agentic-coding-studio/comp4020-riff2-dachi-3`)
+   via `gh issue create` — one issue per distinct piece of work, not one giant
+   issue.
+3. **Issues → iterative build loop.** Work the issues one at a time: implement,
+   verify in the browser (not just `pnpm check`), look for bugs the change
+   introduced, fix them, close the issue with a reference to the commit(s) that
+   closed it. Small commits per issue, not one dump.
+4. **Pause for feedback after each issue closes**, before starting the next one.
+   Don't chain multiple issues without checking in.
+5. Keep `spec/invariants.test.ts` green throughout. `spec/redesign.test.ts`
+   encodes the *original crit brief*, not this riff — edit or delete its
+   assertions as the riff's direction diverges from that brief, per the section
+   above.
+
 ---
 
 # COMP4020 prototype
