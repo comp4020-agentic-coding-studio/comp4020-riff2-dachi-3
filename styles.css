@@ -5,8 +5,9 @@
   --color-text: #14171a;
   --color-text-muted: #4b5259;
   --color-border: #d7dbe0;
-  --color-accent: #1a4fd6;
-  --color-accent-dark: #123a9e;
+  --color-accent: #357735;
+  --color-accent-dark: #285c28;
+  --color-accent-light: #7fc77f;
   --color-accent-contrast: #fff;
   --color-code-bg: #14171a;
   --color-code-text: #e7ecf3;
@@ -67,8 +68,11 @@ a:focus-visible {
 /* header + nav */
 
 .site-header {
-  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
   background: var(--color-surface-raised);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 8%);
 }
 
 .site-header .wrap {
@@ -130,7 +134,6 @@ a:focus-visible {
 
 .hero {
   padding-block: 3rem 2.5rem;
-  border-bottom: 1px solid var(--color-border);
 }
 
 .hero h1 {
@@ -189,8 +192,8 @@ section {
   padding-block: 2.5rem;
 }
 
-section + section {
-  border-top: 1px solid var(--color-border);
+main > section:nth-of-type(even) {
+  background: var(--color-surface);
 }
 
 h2 {
@@ -274,6 +277,61 @@ pre {
   padding: 1rem 1.25rem;
   border-radius: var(--radius);
   overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* command blocks: context label + copy button */
+
+.code-label {
+  margin: 0.75rem 0 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.code-block {
+  position: relative;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-code-text);
+  background: rgb(255 255 255 / 12%);
+  border: 1px solid rgb(255 255 255 / 25%);
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+
+.copy-btn:hover,
+.copy-btn:focus-visible {
+  background: rgb(255 255 255 / 22%);
+}
+
+.copy-btn[data-copied="true"] {
+  color: var(--color-accent-light);
+  border-color: var(--color-accent-light);
+}
+
+/* card icons */
+
+.card-icon {
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+}
+
+.card-icon svg {
+  width: 100%;
+  height: 100%;
 }
 
 :not(pre) > code {
@@ -393,7 +451,7 @@ blockquote {
 /* footer */
 
 .site-footer {
-  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
   padding-block: 2rem;
   color: var(--color-text-muted);
   font-size: 0.9rem;
