@@ -9,6 +9,7 @@
       content="An unofficial redesign of ffmpeg.org: the same real project, restructured for people who have never heard of it."
     />
     <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./copy-code.ts"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +56,9 @@
           </p>
           <div class="card-grid">
             <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="1.5" /><path d="M6.5 9.5 10 12l-3.5 2.5M12 15h5.5" /></svg>
+              </span>
               <span class="tag">Everyday use</span>
               <h3>You want to convert a file</h3>
               <p>
@@ -65,6 +69,9 @@
               <p><a href="./about.html#for-users">Read more →</a></p>
             </div>
             <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 4 12l5 6M15 6l5 6-5 6" /></svg>
+              </span>
               <span class="tag">Building software</span>
               <h3>You're writing an app that touches media</h3>
               <p>
@@ -75,6 +82,9 @@
               <p><a href="./about.html#for-developers">Read more →</a></p>
             </div>
             <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 21 8v8l-9 5-9-5V8Z" /><path d="M3 8l9 5 9-5M12 13v8" /></svg>
+              </span>
               <span class="tag">Shipping a product</span>
               <h3>You're distributing something that includes it</h3>
               <p>
@@ -132,13 +142,20 @@
           </p>
           <div class="card-grid">
             <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+              </span>
               <h3>Already on your system?</h3>
               <p>
-                Most Linux distributions package it. On Debian or Ubuntu:
+                Most Linux distributions package it. Run this in a terminal on Debian or Ubuntu:
               </p>
-              <pre><code>sudo apt install ffmpeg</code></pre>
+              <p class="code-label">Terminal — Debian/Ubuntu</p>
+              <div class="code-block"><pre><code>sudo apt install ffmpeg</code></pre></div>
             </div>
             <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m0 0-4-4m4 4 4-4M5 17v2.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V17" /></svg>
+              </span>
               <h3>Windows or macOS</h3>
               <p>
                 FFmpeg only ships source, so both platforms rely on community-maintained builds.
@@ -148,9 +165,13 @@
               </p>
             </div>
             <div class="card">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.25" /><circle cx="6" cy="18" r="2.25" /><circle cx="18" cy="9" r="2.25" /><path d="M6 8.25V15.75M6 8.25c0 4 3 4.75 6 4.75h3.5M18 11.25V9" /></svg>
+              </span>
               <h3>Build it yourself</h3>
-              <p>The canonical source, straight from the project's own git server:</p>
-              <pre><code>git clone https://git.ffmpeg.org/ffmpeg.git</code></pre>
+              <p>The canonical source, straight from the project's own git server. Run this from a terminal in the directory where you want the source checked out:</p>
+              <p class="code-label">Terminal — any OS with git installed</p>
+              <div class="code-block"><pre><code>git clone https://git.ffmpeg.org/ffmpeg.git</code></pre></div>
             </div>
           </div>
         </div>
